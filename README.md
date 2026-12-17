@@ -22,6 +22,8 @@ Instead of decoding video or reading files at runtime on the microcontroller, `m
 
 ---
 
+![Bad Apple 128x64 OLED preview](VID_20261217_165141.gif)
+
 ## How It Works
 
 `make_bad_apple.py` runs an offline preprocessing and asset-baking pipeline:
