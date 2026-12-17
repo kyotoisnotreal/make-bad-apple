@@ -67,7 +67,7 @@ Instead of decoding video or reading files at runtime on the microcontroller, `m
 Clone or download the repository, then install Pillow:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/kyotoisnotreal/make-bad-apple
 cd make-bad-apple
 pip install Pillow
 ```
