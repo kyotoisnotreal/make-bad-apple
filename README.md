@@ -22,7 +22,9 @@ Instead of decoding video or reading files at runtime on the microcontroller, `m
 
 ---
 
-![Bad Apple 128x64 OLED preview](preview.gif)
+<p align="center">
+  <img src="preview.gif" alt="Bad Apple 128x64 OLED preview" width="384" />
+</p>
 
 ## How It Works
 
